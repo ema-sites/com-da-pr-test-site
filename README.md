@@ -2,6 +2,14 @@
 
 This project boilerplate is for Edge Delivery Services projects that integrate with Adobe Commerce.
 
+## Links
+
+Manage your content: https://da.live/#/ema-sites/com-da-pr-test-site
+
+Check your site:
+- Preview: https://main--com-da-pr-test-site--ema-sites.aem.page/
+- Live: https://main--com-da-pr-test-site--ema-sites.aem.live/
+
 ## Documentation
 
 Before using the boilerplate, we recommend you to go through the documentation on <https://experienceleague.adobe.com/developer/commerce/storefront/> and more specifically:
